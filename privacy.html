@@ -31,14 +31,19 @@
 
   <section>
     <h2>What stays on your phone</h2>
-    <p>Your jobs (workouts), sets, plans and progress, your Safehouse mood check-ins and journal, your chats with Dez and your settings are stored only on your phone. The only parts that ever leave it are what Dez is sent to answer you (see below).</p>
-    <p>If your phone's Google backup is on, Android may back up your progress and settings to your Google account. Safehouse entries, Dez chats and your sign-in are left out of that backup.</p>
+    <p>Your jobs (workouts), sets, plans and progress, your Safehouse mood check-ins and journal, your chats with Dez, the name and profile photo you pick in the app, and your settings are stored only on your phone. The only parts that ever leave it are what Dez is sent to answer you (see below).</p>
+    <p>If your phone's Google backup is on, Android may back up your progress and settings to your Google account. Safehouse entries, Dez chats, your profile photo and your sign-in are left out of that backup.</p>
   </section>
 
   <section>
     <h2>Dez, the AI guide</h2>
-    <p>When you text Dez, your recent messages with him and what he needs to answer (today's job, your streak, today's mood and the notes he keeps about you) are sent to Claude, an AI model made by Anthropic, which writes his reply. If you switch on "Let Dez read my last 3 journal entries" in Settings, those three entries are sent too; it's off unless you turn it on. Anthropic handles this under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+    <p>When you text Dez, your recent messages with him and what he needs to answer (today's job, your streak, today's mood, the name you go by in the app and the notes he keeps about you) are sent to Claude, an AI model made by Anthropic, which writes his reply. If you switch on "Let Dez read my last 3 journal entries" in Settings, those three entries are sent too; it's off unless you turn it on. Anthropic handles this under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
     <p>These messages go through Rep City Server on the computer you connect in Settings, which holds the API key, or straight from your phone if you added your own API key. If neither is set up, Dez answers with offline replies and nothing leaves your phone.</p>
+  </section>
+
+  <section>
+    <h2>Rep City Pro</h2>
+    <p>Pro and Kingpin are monthly subscriptions sold through Google Play. Google Play takes the payment, so Rep City never sees your card or other payment details. Rep City asks Google Play which subscription you have and unlocks its features on your phone. How many Dez texts you've used today is counted on your phone.</p>
   </section>
 
   <section>
@@ -49,6 +54,7 @@
   <section>
     <h2>Your computer and your watch</h2>
     <p>If you connect a computer running Rep City Server, your phone sends it your sign-in so it can check who you are with Supabase. That computer keeps a list of the accounts that joined it (name and email).</p>
+    <p>That computer can also hand your phone new versions of the Rep City app over your Wi-Fi. Android only installs an update signed with the same key as the Rep City already on your phone.</p>
     <p>If you use the Rep City watch app, your phone shares today's job and the sets you log with your watch directly.</p>
   </section>
 
@@ -57,7 +63,8 @@
     <ul>
       <li>No ads, analytics or tracking.</li>
       <li>No selling or sharing your data with anyone else.</li>
-      <li>No access to your location, contacts, photos, camera or microphone.</li>
+      <li>No access to your location, contacts, camera or microphone.</li>
+      <li>No access to your photo library. If you pick a profile photo, Android's photo picker gives Rep City only that one picture.</li>
     </ul>
   </section>
 
